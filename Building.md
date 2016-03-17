@@ -12,9 +12,9 @@ Or directly packaged with different package managers:
 EFILTER depends on various other projects to provide format support. These currently are:
 
 * Python 2.7
-* [six](https://pypi.python.org/pypi/six/)
 * python-dateutil
 * pytz
+* [six](https://pypi.python.org/pypi/six/)
 
 # Building
 
